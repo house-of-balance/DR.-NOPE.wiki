@@ -10,5 +10,5 @@ Heroku has a button to deploy from a github repo which you can see here.
 Click on it.
 
 #### Managing the app
-Fill in the app name then go to the > Resources 
-tab. 
+Fill in the app name then go to the Resources tab. 
+Click the pencil next to 
