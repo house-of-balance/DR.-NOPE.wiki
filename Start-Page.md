@@ -1,3 +1,3 @@
 Real link:
 
-house-of-balance.github.io/DR.-NOPE/wiki
+https://house-of-balance.github.io/DR.-NOPE/wiki
