@@ -7,7 +7,12 @@ Assuming you already have a GitHub account, download the master branch (doesn't 
 > configure the config
 
 #### Making the Heroku app
-Now we get to some dirty stuff, make an app on [the Heroku dashboard](https://dashboard.heroku.com/new-app) andd name it whatever you wan't.
+Now we get to some dirty stuff, make an app on [the Heroku dashboard](https://dashboard.heroku.com/new-app) and name it whatever you want.
+
+#### The github repo
+Why I needed [this section](https://github.com/house-of-balance/DR.-NOPE/wiki/Hosting-With-Heroku#get-the-repo). 
+
+So make a new github repo, and upload the bot files to it. Simple, right?
 
 #### Managing the app
 So now you connect the GitHub repo to the app. Manage the app like normal [over here](dashboard.heroku.com) and go to the "Deploy" tab. Then connect your github account to the repo, blah blah blah.
