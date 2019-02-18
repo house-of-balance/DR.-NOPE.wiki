@@ -1,4 +1,3 @@
-Welcome to the DR. NOPE wiki!
+Real link:
 
-Pages:
-[Self Hosting](./Self-Hosting)
+house-of-balance.github.io/DR.-NOPE/wiki
