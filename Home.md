@@ -1,5 +1,5 @@
 Welcome to the DR. NOPE wiki!
 
 Pages:
-[Self Hosting](./Self-Hosting)
+[Heroku Hosting](./Hosting-With-Heroku)
 [Single HTML Wiki](./Other-Wiki)
